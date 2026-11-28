@@ -6,7 +6,7 @@ putar cepat naik 5 persen sekali detent, tekan kenopnya dan suara langsung
 bisu — semuanya terbaca di layar OLED 128x64.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/_iCuUj_O9bo
 
 ## Komponen
 
